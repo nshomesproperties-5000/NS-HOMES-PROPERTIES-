@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N.S. HOMES & PROPERTIES | Trusted Real Estate</title>
+    <style>
+        :root { --green: #1a4d2e; --blue: #003366; --light: #f8f9fa; }
+        body { font-family: sans-serif; margin: 0; background: var(--light); color: #333; }
+        header { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--green); position: sticky; top: 0; z-index: 100; }
+        .logo-text { font-size: 22px; font-weight: bold; color: var(--green); }
+        .btn { background: var(--green); color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        .hero { text-align: center; padding: 60px 20px; background: white; }
+        .verified-badge { color: var(--blue); font-weight: bold; border: 2px solid var(--blue); padding: 5px 10px; display: inline-block; margin-bottom: 20px; border-radius: 4px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 40px 5%; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-top: 4px solid var(--blue); }
+        .form-section { background: #eee; padding: 40px 5%; text-align: center; }
+        form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 10px; }
+        input, select { padding: 12px; border: 1px solid #ccc; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-text">N.S. HOMES & PROPERTIES</div>
+    <a href="tel:9971845000" class="btn" style="background: var(--blue);">Call 9971845000</a>
+</header>
+
+<section class="hero">
+    <div class="verified-badge">✓ JUSTDIAL VERIFIED PARTNER</div>
+    <h1>Sale | Purchase | Renting</h1>
+    <p>Providing trusted property solutions in Shalimar Garden & Sahibabad since years.</p>
+    <a href="#list" class="btn">List Your Property Now</a>
+</section>
+
+<div class="grid">
+    <div class="card">
+        <h3>Residential Flats</h3>
+        <p>Shalimar Garden, Ghaziabad</p>
+        <p><b>Status: Available</b></p>
+    </div>
+    <div class="card">
+        <h3>Commercial Space</h3>
+        <p>Sahibabad Main Market</p>
+        <p><b>Status: Available</b></p>
+    </div>
+</div>
+
+<section class="form-section" id="list">
+    <h2>Submit Your Property for Approval</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="text" placeholder="Property Location (e.g. Rajendra Nagar)" required>
+        <select>
+            <option>Sale</option>
+            <option>Rent</option>
+        </select>
+        <input type="number" placeholder="Expected Price" required>
+        <button type="submit" class="btn">Send for Approval</button>
+    </form>
+</section>
+
+<footer style="padding: 40px; text-align: center; background: white;">
+    <p><b>Office:</b> Plot No. A-137, Shalimar Garden (Main), Ghaziabad (U.P.) 201005</p>
+</footer>
+
+</body>
+</html>
